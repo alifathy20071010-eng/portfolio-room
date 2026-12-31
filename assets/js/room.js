@@ -128,5 +128,6 @@
     ambient.intensity += ((lit ? 0.9 : 0.12) - ambient.intensity) * 0.06;
     document.getElementById('end').style.display = p > 0.93 ? 'flex' : 'none';
     document.getElementById('hint').style.opacity = p > 0.03 ? 0 : 0.7;
+    renderer.render(scene, camera);
   });
 })().catch(() => location.replace('classic.html'));
